@@ -1,0 +1,31 @@
+name: Verificar taller Café Nube
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Verificar entrega
+        run: |
+          test -s taller-08-integracion-cafe/README.md
+          test -s taller-08-integracion-cafe/datos/pedidos.csv
+          test -s taller-08-integracion-cafe/datos/menu.json
+          test -s taller-08-integracion-cafe/api/menu.json
+          echo "Archivos de la entrega correctos"
+
+      - name: Verificar evidencias
+        run: |
+          for archivo in 01-ventas 02-sqlite 03-api 04-colas; do
+            test -s "taller-08-integracion-cafe/evidencias/$archivo.png"
+          done
+          echo "Las cuatro evidencias están presentes"
