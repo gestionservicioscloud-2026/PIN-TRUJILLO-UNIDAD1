@@ -82,8 +82,8 @@ Elige uno de los cuatro estilos (archivos, base de datos compartida, API o mensa
 
 - [ x] Respondí todas las preguntas (a), (b) y (c) de las partes 1 a 4.
 - [ x] Mis capturas muestran mi usuario y mi puerto, y no muestran contraseñas.
-- [ ] Hice al menos 5 commits etiquetados con el nombre de la carpeta.
-- [ ] La revisión automática de Actions aparece en verde.
+- [x ] Hice al menos 5 commits etiquetados con el nombre de la carpeta.
+- [ x] La revisión automática de Actions aparece en verde.
 
 ---
 
